@@ -1,0 +1,160 @@
+2026-12-28 15:42:43,222 WARNING autopilot.niche: No YOUTUBE_API_KEY or OAuth token: scoring from built-in estimates and Trends only
+2026-12-28 15:42:43,362 INFO    autopilot.niche: Winning niche: AI/Tech Hacks (score 68.5)
+2026-12-28 15:42:43,362 INFO    autopilot.niche:   AI/Tech Hacks                total= 68.5 velocity=0.50 retention=0.60 stock=0.80 safety=0.85 trend=1.00
+2026-12-28 15:42:43,362 INFO    autopilot.niche:   Psychology/Human Behavior    total= 67.8 velocity=0.50 retention=0.75 stock=0.95 safety=0.80 trend=0.50
+2026-12-28 15:42:43,362 INFO    autopilot.niche:   Science/Space Mysteries      total= 66.0 velocity=0.50 retention=0.80 stock=0.90 safety=0.95 trend=0.00
+2026-12-28 15:42:43,362 INFO    autopilot.niche:   PC/Productivity Tricks       total= 60.4 velocity=0.50 retention=0.70 stock=0.70 safety=0.92 trend=0.00
+2026-12-28 15:42:43,362 INFO    autopilot.niche:   Business/Money Stories       total= 56.2 velocity=0.50 retention=0.65 stock=0.85 safety=0.65 trend=0.00
+2026-12-28 15:42:47,473 WARNING autopilot.config: AI provider ollama failed; trying the next one
+2026-12-28 15:42:47,473 ERROR   autopilot: Run failed: All AI providers failed -> ollama: not reachable (ConnectionError)
+Traceback (most recent call last):
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 203, in main
+    create_short(db, engine)
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 89, in create_short
+    topic, angle, plan_id = choose_topic(db, engine, niche, rules)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 61, in choose_topic
+    db.save_plan(niche["key"], engine.plan(niche, db.used_topics(), performance, rules)["days"])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\skills_engine.py", line 221, in plan
+    return self._run("plan", prompt, check)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\skills_engine.py", line 68, in _run
+    data = self.router.generate_json(SYSTEM, prompt + feedback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\config.py", line 194, in generate_json
+    raise AIError("All AI providers failed -> " + " | ".join(errors[-6:]))
+config.AIError: All AI providers failed -> ollama: not reachable (ConnectionError)
+2026-12-28 15:44:50,160 INFO    autopilot.niche: Staying in AI/Tech Hacks (only 0/7 mature public videos)
+2026-12-28 15:44:52,302 WARNING autopilot.config: AI provider ollama failed; trying the next one
+2026-12-28 15:44:52,303 ERROR   autopilot: Run failed: All AI providers failed -> ollama: HTTP 404
+Traceback (most recent call last):
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 203, in main
+    create_short(db, engine)
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 89, in create_short
+    topic, angle, plan_id = choose_topic(db, engine, niche, rules)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 61, in choose_topic
+    db.save_plan(niche["key"], engine.plan(niche, db.used_topics(), performance, rules)["days"])
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\skills_engine.py", line 221, in plan
+    return self._run("plan", prompt, check)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\skills_engine.py", line 68, in _run
+    data = self.router.generate_json(SYSTEM, prompt + feedback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\config.py", line 194, in generate_json
+    raise AIError("All AI providers failed -> " + " | ".join(errors[-6:]))
+config.AIError: All AI providers failed -> ollama: HTTP 404
+2026-12-28 15:47:40,794 INFO    autopilot.niche: Staying in AI/Tech Hacks (only 0/7 mature public videos)
+2026-12-28 15:48:26,557 INFO    autopilot.skills: Skill 'plan' done
+2026-12-28 15:49:09,419 INFO    autopilot.skills: Skill 'ideas' done
+2026-12-28 15:49:09,420 INFO    autopilot: Topic: AI Optimization for Business | format: myth_vs_fact | voice: en-US-AndrewNeural
+2026-12-28 15:49:22,683 WARNING autopilot.skills: Skill 'hook' attempt 1 rejected: hook is longer than 16 words
+2026-12-28 15:49:26,380 WARNING autopilot.skills: Skill 'hook' attempt 2 rejected: 'hook' must be a non-empty str
+2026-12-28 15:49:32,033 INFO    autopilot.skills: Skill 'hook' done
+2026-12-28 15:50:30,830 INFO    autopilot.skills: Skill 'script' done
+2026-12-28 15:50:52,472 WARNING autopilot.skills: Skill 'humanizer' attempt 1 rejected: need between 6 and 16 scenes
+2026-12-28 15:51:53,161 INFO    autopilot.skills: Skill 'humanizer' done
+2026-12-28 15:52:13,852 INFO    autopilot.skills: Skill 'title' done
+2026-12-28 15:52:25,371 INFO    autopilot.skills: Skill 'thumbnail' done
+2026-12-28 15:52:46,574 INFO    autopilot.skills: Skill 'shorts' done
+2026-12-28 15:53:04,436 INFO    autopilot.skills: Skill 'seo' done
+2026-12-28 15:53:38,669 INFO    autopilot.editor: Video encoder: h264_qsv
+2026-12-28 15:53:40,637 INFO    autopilot.editor: Cut 1/21 rendered (openverse-354aa9f1-673a-4e6f-92c4-0811842a97b9)
+2026-12-28 15:53:44,945 INFO    autopilot.editor: Cut 2/21 rendered (openverse-e78087ad-8838-4762-aabf-644ef018da9e)
+2026-12-28 15:53:45,382 WARNING autopilot.editor: Download from openverse failed: 404 Client Error: Not Found for url: https://upload.wikimedia.org/wikipedia/commons/5/55/Dia_browser_AI-assistent.png
+2026-12-28 15:53:47,663 INFO    autopilot.editor: Cut 3/21 rendered (openverse-1706c7f1-570a-4d90-9d72-d8da3d54a9cd)
+2026-12-28 15:53:51,584 INFO    autopilot.editor: Cut 4/21 rendered (openverse-d9b2507b-2e53-4841-a9dc-2d49963f2cd7)
+2026-12-28 15:53:53,552 INFO    autopilot.editor: Cut 5/21 rendered (openverse-9841c97e-11a8-4907-82b3-83d444f04f18)
+2026-12-28 15:53:56,005 INFO    autopilot.editor: Cut 6/21 rendered (openverse-c35358e6-3f12-463d-83c7-f89c4634e7cf)
+2026-12-28 15:53:58,910 INFO    autopilot.editor: Cut 7/21 rendered (openverse-7d1f15e3-0d02-4d78-a4c0-4ea2b2471b33)
+2026-12-28 15:54:01,800 INFO    autopilot.editor: Cut 8/21 rendered (openverse-0164bd91-82f2-4962-ac04-4579a7c56f51)
+2026-12-28 15:54:03,518 INFO    autopilot.editor: Cut 9/21 rendered (openverse-d1c83013-5798-4dc6-9515-ba2e618f8a66)
+2026-12-28 15:54:07,305 INFO    autopilot.editor: Cut 10/21 rendered (openverse-ed52ee49-c075-48c0-84f5-8c52517240b3)
+2026-12-28 15:54:10,586 INFO    autopilot.editor: Cut 11/21 rendered (openverse-60688cd6-7ea9-4e36-8a46-98b7d95d84a7)
+2026-12-28 15:54:13,913 INFO    autopilot.editor: Cut 12/21 rendered (openverse-7f9a9cc3-68f8-4a69-890e-980139885e56)
+2026-12-28 15:54:15,631 INFO    autopilot.editor: Cut 13/21 rendered (openverse-2189f1aa-0f2f-467f-8f0f-341848b215e9)
+2026-12-28 15:54:18,365 INFO    autopilot.editor: Cut 14/21 rendered (openverse-4f103363-8aa6-45a1-9c39-8b4594f83e86)
+2026-12-28 15:54:20,536 INFO    autopilot.editor: Cut 15/21 rendered (openverse-780c2514-069c-4d3c-a69e-fdcca9d9c89a)
+2026-12-28 15:54:23,645 INFO    autopilot.editor: Cut 16/21 rendered (openverse-050e5c6b-3150-4e32-8d90-d2e5a2502dd3)
+2026-12-28 15:54:24,973 INFO    autopilot.editor: Cut 17/21 rendered (openverse-710ca73b-de7b-412f-b9b3-b4a053017e5f)
+2026-12-28 15:54:26,519 INFO    autopilot.editor: Cut 18/21 rendered (openverse-62d0078d-3797-4319-a1f2-0039c58e4f9f)
+2026-12-28 15:54:26,848 WARNING autopilot.editor: openverse refused the request (HTTP 429); skipping it for this video
+2026-12-28 15:54:32,690 INFO    autopilot.editor: Cut 19/21 rendered (openverse-354aa9f1-673a-4e6f-92c4-0811842a97b9)
+2026-12-28 15:54:34,096 INFO    autopilot.editor: Cut 20/21 rendered (openverse-e78087ad-8838-4762-aabf-644ef018da9e)
+2026-12-28 15:54:36,033 INFO    autopilot.editor: Cut 21/21 rendered (openverse-07919321-d61f-46f9-958d-da010ee25a6f)
+2026-12-28 15:54:36,033 INFO    autopilot.voice: assets/music is empty; synthesizing an ambient track
+2026-12-28 15:55:13,808 INFO    autopilot: Short ready: C:\Users\Rakesh\Downloads\YT_AutoPilot\output\short_20261228.mp4 (51.6s)
+2026-12-28 16:23:19,887 INFO    autopilot.niche: Staying in AI/Tech Hacks (only 0/7 mature public videos)
+2026-12-28 16:24:24,243 INFO    autopilot.skills: Skill 'ideas' done
+2026-12-28 16:24:24,245 INFO    autopilot: Topic: AI Personalization for Retail Shopping | format: mini_story | voice: en-US-AvaNeural
+2026-12-28 16:24:33,673 INFO    autopilot.skills: Skill 'hook' done
+2026-12-28 16:25:05,704 WARNING autopilot.skills: Skill 'script' attempt 1 rejected: need between 6 and 16 scenes
+2026-12-28 16:40:07,746 WARNING autopilot.config: AI provider ollama failed; trying the next one
+2026-12-28 16:40:07,748 ERROR   autopilot: Run failed: All AI providers failed -> ollama: timed out
+Traceback (most recent call last):
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 229, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 203, in main
+    create_short(db, engine)
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\main.py", line 96, in create_short
+    draft = engine.script(niche, topic, hook, format_name, rules)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\skills_engine.py", line 135, in script
+    return self._run("script", prompt, self._check_script)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\skills_engine.py", line 68, in _run
+    data = self.router.generate_json(SYSTEM, prompt + feedback)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Rakesh\Downloads\YT_AutoPilot\config.py", line 194, in generate_json
+    raise AIError("All AI providers failed -> " + " | ".join(errors[-6:]))
+config.AIError: All AI providers failed -> ollama: timed out
+2026-12-29 20:42:42,219 INFO    autopilot.niche: Staying in AI/Tech Hacks (only 0/7 mature public videos)
+2026-12-29 20:43:46,777 INFO    autopilot.skills: Skill 'ideas' done
+2026-12-29 20:43:46,778 INFO    autopilot: Topic: AI and Machine Learning in Real Estate | format: mini_story | voice: en-US-AvaNeural
+2026-12-29 20:43:55,204 WARNING autopilot.skills: Skill 'hook' attempt 1 rejected: hook is longer than 16 words
+2026-12-29 20:44:01,397 INFO    autopilot.skills: Skill 'hook' done
+2026-12-29 20:44:14,870 WARNING autopilot.skills: Skill 'script' attempt 1 rejected: need between 6 and 16 scenes
+2026-12-29 20:45:18,199 INFO    autopilot.skills: Skill 'script' done
+2026-12-29 20:45:40,399 WARNING autopilot.skills: Skill 'humanizer' attempt 1 rejected: need between 6 and 16 scenes
+2026-12-29 20:46:23,096 INFO    autopilot.skills: Skill 'humanizer' done
+2026-12-29 20:46:41,925 INFO    autopilot.skills: Skill 'title' done
+2026-12-29 20:46:56,524 INFO    autopilot.skills: Skill 'thumbnail' done
+2026-12-29 20:47:23,856 INFO    autopilot.skills: Skill 'shorts' done
+2026-12-29 20:47:46,560 INFO    autopilot.skills: Skill 'seo' done
+2026-12-29 20:48:01,139 INFO    autopilot.editor: Video encoder: h264_qsv
+2026-12-29 20:48:02,432 INFO    autopilot.editor: Cut 1/22 rendered (openverse-611cdad7-5a0b-4ac5-97d0-bf55272ad7f8)
+2026-12-29 20:48:04,031 INFO    autopilot.editor: Cut 2/22 rendered (openverse-e8ab64f4-8e13-400b-bfcb-7dc9cb0fcb4b)
+2026-12-29 20:48:06,020 INFO    autopilot.editor: Cut 3/22 rendered (openverse-bd925301-0e1b-4e3b-80b3-0690e4d29d51)
+2026-12-29 20:48:07,680 INFO    autopilot.editor: Cut 4/22 rendered (openverse-e26487f1-58ee-490d-a9f1-e83cc9e890f3)
+2026-12-29 20:48:09,573 INFO    autopilot.editor: Cut 5/22 rendered (openverse-8016b30d-dd9c-47b9-b5fb-a4b4ea697787)
+2026-12-29 20:48:13,245 INFO    autopilot.editor: Cut 6/22 rendered (openverse-2eac38bf-d74f-4a9f-9198-f6ec755b802d)
+2026-12-29 20:48:15,965 INFO    autopilot.editor: Cut 7/22 rendered (openverse-b9329dc1-c0d8-406a-88f7-9fbbb62272c4)
+2026-12-29 20:48:17,624 INFO    autopilot.editor: Cut 8/22 rendered (openverse-b592bc07-5d48-4334-a195-17f2129485c5)
+2026-12-29 20:48:20,697 INFO    autopilot.editor: Cut 9/22 rendered (openverse-020d6b17-b082-4afc-9b9f-cde74383c67e)
+2026-12-29 20:48:23,759 INFO    autopilot.editor: Cut 10/22 rendered (openverse-1823ce5e-25d4-4644-904d-cfe63d30716e)
+2026-12-29 20:48:25,993 WARNING autopilot.editor: Bad media openverse-26ab5950-d3c3-4a94-8321-881e65d0bf2a (equested, but no decoder found for: svg
+[fc#0 @ 0000024e9fcdee40] Error binding an input stream to complex filtergraph input format:default.
+Error binding filtergraph inputs/outputs: Invalid argument
+)
+2026-12-29 20:48:28,305 INFO    autopilot.editor: Cut 11/22 rendered (openverse-e21ebf98-d6cb-4132-91d9-7c61d2d93cba)
+2026-12-29 20:48:29,967 INFO    autopilot.editor: Cut 12/22 rendered (openverse-7608e14b-72a2-4a42-96d8-e6cd0e69ae4f)
+2026-12-29 20:48:32,629 INFO    autopilot.editor: Cut 13/22 rendered (openverse-df313ae0-e903-4e8d-b7c7-59a977dcbe32)
+2026-12-29 20:48:35,812 INFO    autopilot.editor: Cut 14/22 rendered (openverse-5f0b643d-36ee-4879-8fe0-fdca0dcc39c9)
+2026-12-29 20:48:38,061 INFO    autopilot.editor: Cut 15/22 rendered (openverse-3605bddd-97c0-42ef-93a2-b98cf6ee77b9)
+2026-12-29 20:48:42,607 INFO    autopilot.editor: Cut 16/22 rendered (openverse-f39c19f7-377f-46ab-8346-4e0d4762a6c4)
+2026-12-29 20:48:44,145 INFO    autopilot.editor: Cut 17/22 rendered (openverse-9dfe84e7-0725-4a1d-beeb-47453ce3cf06)
+2026-12-29 20:48:47,050 INFO    autopilot.editor: Cut 18/22 rendered (openverse-b4c23c06-ea96-4455-bcb9-83db2fb4cf06)
+2026-12-29 20:48:48,455 INFO    autopilot.editor: Cut 19/22 rendered (openverse-d5903a10-bb70-47ab-bbb3-8427e61140ea)
+2026-12-29 20:49:11,736 INFO    autopilot.editor: Cut 20/22 rendered (nasa-MeetGIFT_16x9)
+2026-12-29 20:49:14,423 INFO    autopilot.editor: Cut 21/22 rendered (openverse-57a4ca4b-d2f5-40d6-90a3-f91920265a4d)
+2026-12-29 20:49:16,349 INFO    autopilot.editor: Cut 22/22 rendered (openverse-f80e2460-8050-43b9-83e0-6d3f2ebef404)
+2026-12-29 20:49:48,877 INFO    autopilot: Short ready: C:\Users\Rakesh\Desktop\AIDASHFACTORY\AI-DASH-FACTORY\ai-video-factory\output\short_20261229.mp4 (54.0s)

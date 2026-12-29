@@ -1,0 +1,12 @@
+.env
+client_secret.json
+token.json
+*.db
+.venv/
+__pycache__/
+output/
+work/
+cache/
+assets/cache/
+logs/
+.run.lock
